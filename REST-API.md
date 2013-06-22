@@ -36,9 +36,10 @@ Responds body in some formats for a given jumly code.
 
 It supports next.
 
-* PNG
-* GIF
-* JPEG
+* image
+  * PNG, GIF, JPEG
+  * base64 encoded
+* text/html
 
 Actually JPEG is NOT recommended because of no transparent background.
 
