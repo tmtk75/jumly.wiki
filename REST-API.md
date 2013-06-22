@@ -32,7 +32,7 @@ jumly.css "background-color":"#8CC84B"
 
 --------
 ### POST
-Responds a png images for a given jumly code.
+Responds body in some formats for a given jumly code.
 
 It supports next.
 
