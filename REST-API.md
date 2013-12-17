@@ -1,6 +1,6 @@
 > ** This API is in progress. Unstable **
 
-Now `http://jumly.herokuapp.com/` provides these REST APIs.
+Now `http://jumly.tmtk.net/` provides these REST APIs.
 
 ## /api/diagrams
 ### GET
@@ -23,12 +23,12 @@ jumly.css "background-color":"#8CC84B"
 
 ##### \<img> tag
 ```html
-<img src='http://jumly.herokuapp.com/api/diagrams?data=%40found+%22You%22%2C+-%3E%0A++%40message+%22Think%22%2C+-%3E%0A++++%40message+%22Write+your+idea%22%2C+%22JUMLY%22%2C+-%3E%0A++++++%40create+%22Diagram%22%0Ajumly.css+%22background-color%22%3A%22%238CC84B%22'/>
+<img src='http://jumly.tmtk.net/api/diagrams?data=%40found+%22You%22%2C+-%3E%0A++%40message+%22Think%22%2C+-%3E%0A++++%40message+%22Write+your+idea%22%2C+%22JUMLY%22%2C+-%3E%0A++++++%40create+%22Diagram%22%0Ajumly.css+%22background-color%22%3A%22%238CC84B%22'/>
 ```
 ##### Image you get
-<img src='http://jumly.herokuapp.com/api/diagrams?data=%40found+%22You%22%2C+-%3E%0A++%40message+%22Think%22%2C+-%3E%0A++++%40message+%22Write+your+idea%22%2C+%22JUMLY%22%2C+-%3E%0A++++++%40create+%22Diagram%22%0Ajumly.css+%22background-color%22%3A%22%238CC84B%22'/>
+<img src='http://jumly.tmtk.net/api/diagrams?data=%40found+%22You%22%2C+-%3E%0A++%40message+%22Think%22%2C+-%3E%0A++++%40message+%22Write+your+idea%22%2C+%22JUMLY%22%2C+-%3E%0A++++++%40create+%22Diagram%22%0Ajumly.css+%22background-color%22%3A%22%238CC84B%22'/>
 
-<http://jumly.herokuapp.com/api/diagrams?data=%40found+%22You%22%2C+-%3E%0A++%40message+%22Think%22%2C+-%3E%0A++++%40message+%22Write+your+idea%22%2C+%22JUMLY%22%2C+-%3E%0A++++++%40create+%22Diagram%22%0Ajumly.css+%22background-color%22%3A%22%238CC84B%22>
+<http://jumly.tmtk.net/api/diagrams?data=%40found+%22You%22%2C+-%3E%0A++%40message+%22Think%22%2C+-%3E%0A++++%40message+%22Write+your+idea%22%2C+%22JUMLY%22%2C+-%3E%0A++++++%40create+%22Diagram%22%0Ajumly.css+%22background-color%22%3A%22%238CC84B%22>
 
 --------
 ### POST
@@ -64,7 +64,7 @@ Binary data is responded.
 ```bash
 curl -XPOST \
      -H"content-type:text/jumly+sequence" \
-     jumly.herokuapp.com/api/diagrams \
+     jumly.tmtk.net/api/diagrams \
      -d "\@found 'You'" 
 ```
 
@@ -74,7 +74,7 @@ Base64-encoded body is responded.
 curl -XPOST \
      -H"content-type:text/jumly+sequence" \
      -H"accept:image/png;base64" \
-     jumly.herokuapp.com/api/diagrams \
+     jumly.tmtk.net/api/diagrams \
      -d "\@found 'You'" 
 iVBORw0KGgoAAAANSUhEUgAAAHEAAABW...
 ```
@@ -84,10 +84,10 @@ iVBORw0KGgoAAAANSUhEUgAAAHEAAABW...
 curl -XPOST \
      -H"content-type:text/jumly+sequence" \
      -H"accept:text/html" \
-     jumly.herokuapp.com/api/diagrams \
+     jumly.tmtk.net/api/diagrams \
      -d "\@found 'You'" 
 ```
 ```html
-<link rel="stylesheet" href="http://jumly.herokuapp.com/release/jumly.min.css"/>
+<link rel="stylesheet" href="http://jumly.tmtk.net/release/jumly.min.css"/>
 <div class="sequence-diagram diagram" style="width: 100px; "><div class="participant found" style="left: 0px; "><div class="name">You</div></div><div class="interaction activated"><div class="occurrence leftmos
 ```
